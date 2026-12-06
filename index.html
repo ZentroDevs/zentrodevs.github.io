@@ -3,8 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZentroDevs – Shape Score and Daymall</title>
-<meta name="description" content="Shape Score is a simple drawing game: draw shapes with your finger and get a score for your accuracy. By ZentroDevs.">
+<title>Shape Score: Free Drawing Game for Android | ZentroDevs</title>
+<meta name="description" content="Shape Score is a free Android drawing game. Draw 31 shapes with your finger, get an instant accuracy score and clear 100 levels.">
+<link rel="canonical" href="https://zentrodevs.github.io/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZentroDevs">
+<meta property="og:title" content="Shape Score: Free Drawing Game for Android">
+<meta property="og:description" content="Draw shapes with your finger and get an instant accuracy score. 100 levels, daily challenges, XP and achievements.">
+<meta property="og:url" content="https://zentrodevs.github.io/">
+<meta property="og:image" content="https://zentrodevs.github.io/assets/shape-score-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shape Score drawing game showing a circle drawn on a phone and a 93 percent accuracy score">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shape Score: Free Drawing Game for Android">
+<meta name="twitter:description" content="Draw shapes with your finger and get an instant accuracy score.">
+<meta name="twitter:image" content="https://zentrodevs.github.io/assets/shape-score-og.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://zentrodevs.github.io/#org",
+      "name": "ZentroDevs",
+      "url": "https://zentrodevs.github.io/",
+      "logo": "https://zentrodevs.github.io/assets/icon-192.png",
+      "email": "playstoreadsss@gmail.com"
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://zentrodevs.github.io/#shape-score",
+      "name": "Shape Score",
+      "description": "A free drawing game for Android. Draw shapes with your finger and get an instant accuracy score across 100 levels, daily challenges, XP and achievements.",
+      "operatingSystem": "Android",
+      "applicationCategory": "GameApplication",
+      "url": "https://zentrodevs.github.io/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=shapescore.app&hl=en",
+      "image": "https://zentrodevs.github.io/assets/shape-score-logo.png",
+      "screenshot": [
+        "https://zentrodevs.github.io/assets/shape-score-lift-finger-drawing.jpg",
+        "https://zentrodevs.github.io/assets/shape-score-accuracy-score.jpg",
+        "https://zentrodevs.github.io/assets/shape-score-levels.jpg"
+      ],
+      "inLanguage": "en",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://zentrodevs.github.io/#org" }
+    }
+  ]
+}
+</script>
 <style>
   :root {
     --bg: #f6f7f5;
@@ -89,6 +141,15 @@
 
   .links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; }
 
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 0 14px; margin: 28px 0 0; scroll-snap-type: x proximity; }
+  .shots figure { margin: 0; flex: 0 0 auto; scroll-snap-align: start; }
+  .shots img { display: block; width: 210px; height: auto; border-radius: 20px; border: 1px solid var(--line); }
+  .shots figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 8px; max-width: 210px; }
+
+  .guides { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 10px; }
+  .guides a { display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--surface); }
+  .guides a span { display: block; color: var(--muted); font-size: 0.93rem; margin-top: 2px; }
+
   footer { border-top: 1px solid var(--line); padding: 40px 0 64px; color: var(--muted); font-size: 0.95rem; }
   footer a { color: var(--muted); margin-right: 18px; }
 </style>
@@ -97,12 +158,12 @@
   <div class="wrap">
     <nav>
       <strong>ZentroDevs</strong>
-      <div><a href="#how">How to play</a><a href="#faq">FAQ</a><a href="#daymall">Daymall</a></div>
+      <div><a href="#how">How to play</a><a href="#learn">Guides</a><a href="#faq">FAQ</a><a href="#daymall">Daymall</a></div>
     </nav>
 
     <header class="hero">
       <h1>Draw the perfect shape.</h1>
-      <p>Shape Score is a simple drawing game. Draw a shape with your finger and get a score for how accurate it is.</p>
+      <p>Shape Score is a free drawing game for Android. Draw a shape with your finger and get an instant score for how accurate it is.</p>
       <a class="btn" href="https://play.google.com/store/apps/details?id=shapescore.app&amp;hl=en">Get it on Google Play</a>
       <div class="score" role="img" aria-label="Example score of 94 percent"><span>94%</span></div>
       <div class="score-note">Example score</div>
@@ -111,17 +172,23 @@
     <main>
       <section id="about">
         <h2>What is Shape Score?</h2>
-        <p class="lead">Think you can draw a perfect circle or a straight-sided triangle? Shape Score tests it.</p>
-        <p class="lead">You draw each shape with one finger, lift it when you are done, and see how close you came. Then try again and beat your best.</p>
+        <p class="lead">Shape Score is a free Android game that measures how accurately you can draw shapes by hand. Think you can draw a perfect circle or a straight-sided triangle? Shape Score tests it.</p>
+        <p class="lead">Draw each shape with one finger and see how close you came, from circles and squares to stars, hearts and spirals. Clear 100 levels, take on a new Daily Challenge, and beat your best score.</p>
+        <div class="shots">
+          <figure><img src="/assets/shape-score-lift-finger-drawing.jpg" alt="A square drawn in four strokes in the Shape Score game, with the Done button below" width="210" height="373" loading="lazy"><figcaption>Draw a shape, in one stroke or in pieces.</figcaption></figure>
+          <figure><img src="/assets/shape-score-accuracy-score.jpg" alt="The Shape Score result screen showing a 92 percent accuracy score with grade A" width="210" height="373" loading="lazy"><figcaption>See your accuracy score and grade.</figcaption></figure>
+          <figure><img src="/assets/shape-score-levels.jpg" alt="The Shape Score level select screen with level 1 open and later levels locked" width="210" height="373" loading="lazy"><figcaption>Clear 100 levels to earn stars.</figcaption></figure>
+          <figure><img src="/assets/shape-score-stats-xp.jpg" alt="The Shape Score stats screen showing player level, XP, accuracy and streak" width="210" height="373" loading="lazy"><figcaption>Track your XP, accuracy and streak.</figcaption></figure>
+        </div>
       </section>
 
       <section id="how">
         <h2>How to play</h2>
         <ol class="steps">
-          <li><strong>Choose a shape</strong><span>Pick the shape you want to draw.</span></li>
-          <li><strong>Draw it with your finger</strong><span>Trace the shape on the screen in one stroke.</span></li>
-          <li><strong>Lift your finger</strong><span>Lifting your finger finishes the drawing.</span></li>
-          <li><strong>Get your score</strong><span>See how accurate your shape was, then challenge yourself to do better.</span></li>
+          <li><strong>Choose a mode and a shape</strong><span>Play the levels, pick a shape in Free Draw or Practice, or try Lift Finger mode.</span></li>
+          <li><strong>Draw it with your finger</strong><span>Trace the dotted guide in one stroke. In Lift Finger mode you can draw it in pieces.</span></li>
+          <li><strong>Lift your finger</strong><span>In the single-stroke modes, lifting your finger finishes the drawing. In Lift Finger mode, tap Done.</span></li>
+          <li><strong>Get your score</strong><span>See your accuracy percentage and grade, earn XP, then challenge yourself to do better.</span></li>
         </ol>
       </section>
 
@@ -130,34 +197,60 @@
         <dl>
           <dt>Touch controls</dt>
           <dd>Draw directly on your screen. There is nothing to learn before you start.</dd>
-          <dt>Multiple shapes</dt>
-          <dd>Try different shapes and find out which ones you draw best.</dd>
+          <dt>31 shapes</dt>
+          <dd>Try basic, geometry, fun and advanced shapes and find out which ones you draw best.</dd>
           <dt>A score for every drawing</dt>
-          <dd>Each attempt is scored, so you can see exactly how accurate you were.</dd>
-          <dt>Improve with practice</dt>
-          <dd>Your hand gets steadier the more you play. Use your scores to aim for better results.</dd>
+          <dd>Each attempt gets an accuracy percentage and a grade. <a href="/shape-score/how-scoring-works/">See how the score is calculated.</a></dd>
+          <dt>100 levels with stars</dt>
+          <dd>Reach the pass mark to unlock the next level and score higher for up to three stars.</dd>
+          <dt>Lift Finger mode</dt>
+          <dd>Draw a shape in several strokes and tap Done when you are finished.</dd>
+          <dt>Daily Challenge, XP and achievements</dt>
+          <dd>A new shape every day, XP and ranks as you play, daily streaks and 20 achievements to unlock.</dd>
           <dt>Quick to play</dt>
           <dd>A round takes seconds, so it fits any short break.</dd>
         </dl>
+      </section>
+
+      <section id="learn">
+        <h2>Guides</h2>
+        <p class="lead">Want a higher score? These guides explain how Shape Score works and how to draw steadier shapes.</p>
+        <ul class="guides">
+          <li><a href="/shape-score/how-scoring-works/">How Shape Score calculates your accuracy<span>The three parts of every score, the grades, and how XP is earned.</span></a></li>
+          <li><a href="/shape-score/draw-a-perfect-circle/">How to draw a perfect circle and other shapes<span>Practical tips and a five-minute practice routine.</span></a></li>
+          <li><a href="/shape-score/game-modes/">Game modes, levels, XP and achievements<span>Everything you can do in the game.</span></a></li>
+        </ul>
       </section>
 
       <section id="faq">
         <h2>Questions</h2>
         <details>
           <summary>Is Shape Score free?</summary>
-          <p>You can download it from Google Play and play it. The game shows ads.</p>
+          <p>Yes. Shape Score is free to download and play from Google Play. The game shows ads.</p>
         </details>
         <details>
           <summary>Which devices does it run on?</summary>
           <p>Shape Score is available for Android on Google Play.</p>
         </details>
         <details>
+          <summary>How is my drawing scored?</summary>
+          <p>Your score combines how closely your line matches the shape, how smooth it is and how completely you finished it. <a href="/shape-score/how-scoring-works/">Read the full explanation.</a></p>
+        </details>
+        <details>
+          <summary>What is Lift Finger mode?</summary>
+          <p>A mode where you can draw a shape in several strokes, lifting your finger between them, then tap Done to score it.</p>
+        </details>
+        <details>
+          <summary>How many shapes and levels are there?</summary>
+          <p>There are 31 shapes and 100 levels, plus a new Daily Challenge every day. <a href="/shape-score/game-modes/">See all the game modes.</a></p>
+        </details>
+        <details>
           <summary>Does it collect my data?</summary>
-          <p>The Google Play data safety section for Shape Score lists no data collected and no data shared with third parties. You can read the full <a href="/Shape-score-privacy/">privacy policy</a>.</p>
+          <p>Your name, scores, progress and latest drawing are saved on your device. The game shows ads from Google AdMob, which may use device identifiers. See the Data safety section on Google Play and the <a href="/Shape-score-privacy/">privacy policy</a> for details.</p>
         </details>
         <details>
           <summary>Is it suitable for children?</summary>
-          <p>Shape Score is rated for ages 3 and up on Google Play.</p>
+          <p>Shape Score is rated Everyone on Google Play.</p>
         </details>
         <details>
           <summary>How do I contact support?</summary>

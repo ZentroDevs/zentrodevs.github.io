@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Shape Score Calculates Your Drawing Accuracy (Score Explained)</title>
+<meta name="description" content="How the Shape Score drawing game scores your shapes: shape match, smoothness and completion, what the grades and percentages mean, and how XP is earned.">
+<link rel="canonical" href="https://zentrodevs.github.io/shape-score/how-scoring-works/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ZentroDevs">
+<meta property="og:title" content="How Shape Score Calculates Your Drawing Accuracy">
+<meta property="og:description" content="The three parts of every Shape Score result, what the grades mean, and how XP is earned.">
+<meta property="og:url" content="https://zentrodevs.github.io/shape-score/how-scoring-works/">
+<meta property="og:image" content="https://zentrodevs.github.io/assets/shape-score-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Shape Score Calculates Your Drawing Accuracy">
+<meta name="twitter:description" content="The three parts of every Shape Score result, what the grades mean, and how XP is earned.">
+<meta name="twitter:image" content="https://zentrodevs.github.io/assets/shape-score-og.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How Shape Score Calculates Your Drawing Accuracy",
+      "description": "How the Shape Score drawing game scores your shapes: shape match, smoothness and completion, what the grades mean, and how XP is earned.",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "mainEntityOfPage": "https://zentrodevs.github.io/shape-score/how-scoring-works/",
+      "image": "https://zentrodevs.github.io/assets/shape-score-og.jpg",
+      "author": { "@type": "Organization", "name": "ZentroDevs", "url": "https://zentrodevs.github.io/" },
+      "publisher": { "@type": "Organization", "name": "ZentroDevs", "url": "https://zentrodevs.github.io/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "ZentroDevs", "item": "https://zentrodevs.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Shape Score", "item": "https://zentrodevs.github.io/#about" },
+        { "@type": "ListItem", "position": 3, "name": "How scoring works" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <strong><a href="/">ZentroDevs</a></strong>
+    <div><a class="l" href="/shape-score/game-modes/">Game modes</a><a class="l" href="/shape-score/draw-a-perfect-circle/">Drawing tips</a></div>
+  </nav>
+
+  <main>
+  <article>
+    <p class="crumbs"><a href="/">ZentroDevs</a> › <a href="/#about">Shape Score</a> › How scoring works</p>
+    <h1>How Shape Score calculates your drawing accuracy</h1>
+    <p class="meta">By ZentroDevs · Last updated December 6, 2026</p>
+
+    <div class="answer">
+      <strong>Short answer</strong>
+      Every drawing gets one percentage made of three parts: <b>how closely your line matches the shape (62%)</b>, <b>how smooth your line is (18%)</b> and <b>how completely you finished the shape (20%)</b>. A drawing that doesn't match the shape is capped, however smooth it is.
+    </div>
+
+    <h2>The three parts of your score</h2>
+    <div class="tw">
+    <table>
+      <thead><tr><th>Part</th><th>Share of score</th><th>What it measures</th></tr></thead>
+      <tbody>
+        <tr><td>Shape match</td><td>62%</td><td>How close your line is to the ideal outline of the shape you were asked to draw.</td></tr>
+        <tr><td>Smoothness</td><td>18%</td><td>How steady your line is. Sudden wobbles and sharp changes of direction lower it.</td></tr>
+        <tr><td>Completion</td><td>20%</td><td>Whether you drew the whole shape and finished it where you started.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h3>1. Shape match (62%)</h3>
+    <p>This is the biggest part. Your drawing is compared with the ideal outline of the shape. Size and position don't matter: Shape Score resizes and centres your drawing before comparing, so a small circle in a corner can score the same as a big one in the middle. Where you start and which direction you draw don't matter either, and shapes such as squares and triangles are accepted when they are slightly rotated.</p>
+
+    <h3>2. Smoothness (18%)</h3>
+    <p>A steady line scores higher than a shaky one. Slowing down on corners and curves is the easiest way to raise this part.</p>
+
+    <h3>3. Completion (20%)</h3>
+    <p>When you draw in a single stroke, this part rewards drawing the full length of the shape and bringing your finger back close to where you started. In Lift Finger mode, completion instead measures how much of the shape's outline you managed to cover.</p>
+
+    <h2>Why a wrong shape can't score well</h2>
+    <p>Shape match is a gatekeeper. If it is low, your overall score is limited no matter how smooth or complete the line is:</p>
+    <ul>
+      <li>Shape match below 45%: overall score is capped at 52%.</li>
+      <li>Shape match below 55%: capped at 68%.</li>
+      <li>Shape match below 65%: capped at 78%.</li>
+    </ul>
+    <p>Very small scribbles (under about 40 pixels across) are capped at 40%, and a stroke that is too short to measure is scored as too short.</p>
+
+    <h2>Scoring when you lift your finger</h2>
+    <p>In <a href="/shape-score/game-modes/">Lift Finger mode</a> you can draw a shape in several pieces and tap Done when you're finished. Each stroke is judged on its own, the gaps between strokes are ignored, and the order and direction you draw the strokes in don't matter. Your finished drawing is compared with the outline of the shape, and the score also reflects how much of the outline is covered.</p>
+    <figure>
+      <img src="/assets/shape-score-lift-finger-drawing.jpg" alt="A square drawn in four separate strokes in Shape Score's Lift Finger mode, with the Done button below" width="300" height="533" loading="lazy">
+      <figcaption>A square drawn in four strokes in Lift Finger mode.</figcaption>
+    </figure>
+
+    <h2>What the grades and percentages mean</h2>
+    <div class="tw">
+    <table>
+      <thead><tr><th>Score</th><th>Grade</th><th>Message in the app</th></tr></thead>
+      <tbody>
+        <tr><td>96% and above</td><td>A+</td><td>Perfect</td></tr>
+        <tr><td>92–95%</td><td>A</td><td>Excellent</td></tr>
+        <tr><td>86–91%</td><td>B+</td><td>Great</td></tr>
+        <tr><td>80–85%</td><td>B</td><td>Nice</td></tr>
+        <tr><td>70–79%</td><td>C</td><td>Keep going</td></tr>
+        <tr><td>Below 70%</td><td>D</td><td>Try again</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure>
+      <img src="/assets/shape-score-accuracy-score.jpg" alt="The Shape Score result screen showing a 92 percent score, grade A, and the player's XP progress" width="300" height="533" loading="lazy">
+      <figcaption>A result screen showing a 92% score and Grade A.</figcaption>
+    </figure>
+
+    <h2>How much you need to pass, and how XP is earned</h2>
+    <ul>
+      <li><b>Passing:</b> in Free Draw you need 70% or more for a drawing to count. In the 100 levels the pass mark starts at 70% and rises to 80% in the last levels.</li>
+      <li><b>XP:</b> a counted drawing at 80% or more earns 5 XP, and 90% or more earns 10 XP.</li>
+      <li><b>Daily Challenge:</b> scoring 90% or more on the day's shape earns a 50 XP bonus.</li>
+    </ul>
+    <p>See <a href="/shape-score/game-modes/">game modes, levels, XP and achievements</a> for the full list, or the <a href="/shape-score/draw-a-perfect-circle/">drawing tips</a> to raise your score.</p>
+
+    <h2>Common questions</h2>
+    <details>
+      <summary>What is a good score in Shape Score?</summary>
+      <p>70% passes the early levels, 80% or more earns XP and a B grade, and 90% or more is an A-range result that also earns the bigger XP reward and the Daily Challenge bonus.</p>
+    </details>
+    <details>
+      <summary>Does the size of my drawing change my score?</summary>
+      <p>No. Your drawing is resized before it is compared with the shape, so only the proportions matter. Very tiny scribbles are capped.</p>
+    </details>
+    <details>
+      <summary>Why did a smooth line still get a low score?</summary>
+      <p>Because shape match carries the most weight. A smooth line that doesn't follow the shape is capped, so trace the guide first and worry about smoothness second.</p>
+    </details>
+    <details>
+      <summary>Does drawing faster or slower change my score?</summary>
+      <p>Your accuracy score doesn't depend on speed. Drawing time is shown separately, and a few achievements reward quick drawings.</p>
+    </details>
+
+    <div class="cta">
+      <h2>Try it yourself</h2>
+      <p>Pick a shape, draw it and see your own score.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=shapescore.app&amp;hl=en">Get Shape Score on Google Play</a>
+    </div>
+
+    <h2>More about Shape Score</h2>
+    <ul class="related">
+      <li><a href="/shape-score/draw-a-perfect-circle/">How to draw a perfect circle and other shapes<span>Practical tips to raise your accuracy.</span></a></li>
+      <li><a href="/shape-score/game-modes/">Game modes, levels, XP and achievements<span>Everything you can do in the game.</span></a></li>
+    </ul>
+  </article>
+  </main>
+
+  <footer>
+    <p><a href="/">Home</a><a href="/Shape-score-privacy/">Shape Score privacy</a><a href="mailto:playstoreadsss@gmail.com">Contact</a></p>
+    <p>&copy; 2026 ZentroDevs</p>
+  </footer>
+</div>
+</body>
+</html>
